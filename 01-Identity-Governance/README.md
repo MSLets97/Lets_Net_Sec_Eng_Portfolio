@@ -55,12 +55,12 @@ flowchart LR
 
 ## 🚦 Lab Progress
 
-| Lab | Subcategory | Pluralsight Category | Status | README |
-|---|---|---|---|---|
-| Entra ID User & Group Management | Identity Management | Security · Cloud | 🔜 Next Up | Coming soon |
-| Configuring Azure RBAC | Access Control | Security · Cloud | 🔜 Planned | Coming soon |
-| Implementing Azure Policy | Governance & Compliance | Security · Cloud | 🔜 Planned | Coming soon |
-| Key Vault Secrets Management | Secrets Management | Security · Cloud | 🔜 Planned | Coming soon |
+| Lab | Subcategory | Status | README |
+|---|---|---|---|
+| Entra ID User & Group Management | Identity Management | 🔜 Next Up | Coming soon |
+| Configuring Azure RBAC | Access Control | 🔜 Planned | Coming soon |
+| Implementing Azure Policy | Governance & Compliance | 🔜 Planned | Coming soon |
+| Key Vault Secrets Management | Secrets Management | 🔜 Planned | Coming soon |
 
 ---
 

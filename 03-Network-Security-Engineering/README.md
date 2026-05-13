@@ -81,27 +81,27 @@ flowchart TB
 ## 🚦 Lab Progress
 
 ### 🏗️ Network Foundations
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| Deploying a Virtual Network & Subnets | Security · Cloud | ✅ Complete | [View →](vnet-subnet-nsg/README.md) |
-| Deploying a Virtual Machine (Azure Portal) | Security · Cloud | ✅ Complete | [View →](azure-vm-deployment/README.md) |
+| Lab | Status | README |
+|---|---|---|
+| Deploying a Virtual Network & Subnets | ✅ Complete | [View →](vnet-subnet-nsg/README.md) |
+| Deploying a Virtual Machine (Azure Portal) | ✅ Complete | [View →](azure-vm-deployment/README.md) |
 
 ### 🔗 Private Connectivity
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| VNet Peering — Hub-and-Spoke | Security · IT Ops | 🔜 Next Up | Coming soon |
-| Private Link & Private Endpoints | Security · Cloud | 🔜 Planned | Coming soon |
+| Lab | Status | README |
+|---|---|---|
+| VNet Peering — Hub-and-Spoke | 🔜 Next Up | Coming soon |
+| Private Link & Private Endpoints | 🔜 Planned | Coming soon |
 
 ### 🔥 Perimeter Security
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| Azure Firewall Configuration | Security · IT Ops | 🔜 Planned | Coming soon |
-| Web Application Firewall (WAF) | Security | 🔜 Planned | Coming soon |
+| Lab | Status | README |
+|---|---|---|
+| Azure Firewall Configuration | 🔜 Planned | Coming soon |
+| Web Application Firewall (WAF) | 🔜 Planned | Coming soon |
 
 ### 🔐 Secure Remote Access
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| Azure Bastion — Secure RDP/SSH | Security · Cloud | 🔜 Planned | Coming soon |
+| Lab | Status | README |
+|---|---|---|
+| Azure Bastion — Secure RDP/SSH | 🔜 Planned | Coming soon |
 
 ---
 

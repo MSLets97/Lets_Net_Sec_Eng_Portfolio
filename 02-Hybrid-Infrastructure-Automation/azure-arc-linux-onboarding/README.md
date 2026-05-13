@@ -1,9 +1,5 @@
 # 🐧 Onboarding Linux to Azure Arc
 
-> **Pillar:** 02 — Hybrid Infrastructure & Automation
-> **Subcategory:** Hybrid Management
-> **Pluralsight Category:** Cloud · IT Ops
-> **Level:** Beginner | **Duration:** 1 hour
 
 ![AzureArc](https://img.shields.io/badge/Azure-Arc-0078D4?logo=microsoftazure)
 ![Linux](https://img.shields.io/badge/OS-Linux-FCC624?logo=linux)

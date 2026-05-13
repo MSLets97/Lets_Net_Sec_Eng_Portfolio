@@ -74,20 +74,20 @@ flowchart LR
 ## 🚦 Lab Progress
 
 ### 🔎 SIEM & Threat Detection
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| Microsoft Sentinel: Create & Configure | Security | 🔜 Next Up | Coming soon |
-| KQL for Threat Hunting | Security | 🔜 Planned | Coming soon |
+| Lab | Status | README |
+|---|---|---|
+| Microsoft Sentinel: Create & Configure | 🔜 Next Up | Coming soon |
+| KQL for Threat Hunting | 🔜 Planned | Coming soon |
 
 ### ⚡ SOAR & Automation
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| Logic App Playbooks (Automated Response) | Security · IT Ops | 🔜 Planned | Coming soon |
+| Lab | Status | README |
+|---|---|---|
+| Logic App Playbooks (Automated Response) | 🔜 Planned | Coming soon |
 
 ### 🛡️ Cloud Security Posture
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| Defender for Cloud: Configuration & Alerts | Security · Cloud | 🔜 Planned | Coming soon |
+| Lab | Status | README |
+|---|---|---|
+| Defender for Cloud: Configuration & Alerts | 🔜 Planned | Coming soon |
 
 ---
 

@@ -63,12 +63,12 @@ flowchart TB
 
 ## 🚦 Lab Progress
 
-| Lab | Subcategory | Pluralsight Category | Status | README |
-|---|---|---|---|---|
-| Onboard Linux to Azure Arc | Hybrid Management | Cloud · IT Ops | ✅ Complete | [View →](azure-arc-linux-onboarding/README.md) |
-| Onboard Windows Server to Azure Arc | Hybrid Management | Cloud · IT Ops | 🔄 In Progress | [View →](azure-arc-windows-onboarding/README.md) |
-| Terraform: Deploy Azure Resources | Infrastructure as Code | Cloud · IT Ops | 🔜 Planned | Coming soon |
-| Bicep / ARM Templates | Infrastructure as Code | Cloud · IT Ops | 🔜 Planned | Coming soon |
+| Lab | Subcategory | Status | README |
+|---|---|---|---|
+| Onboard Linux to Azure Arc | Hybrid Management | ✅ Complete | [View →](azure-arc-linux-onboarding/README.md) |
+| Onboard Windows Server to Azure Arc | Hybrid Management | 🔄 In Progress | [View →](azure-arc-windows-onboarding/README.md) |
+| Terraform: Deploy Azure Resources | Infrastructure as Code | 🔜 Planned | Coming soon |
+| Bicep / ARM Templates | Infrastructure as Code | 🔜 Planned | Coming soon |
 
 ---
 

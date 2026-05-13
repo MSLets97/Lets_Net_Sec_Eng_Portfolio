@@ -10,7 +10,6 @@
 ![KQL](https://img.shields.io/badge/Query-KQL-orange)
 ![NSG](https://img.shields.io/badge/Network-NSG%20%7C%20WAF-red)
 ![Status](https://img.shields.io/badge/Status-Active%20Build-brightgreen)
-![Pluralsight](https://img.shields.io/badge/Training-Pluralsight-F15B2A?logo=pluralsight)
 
 ---
 
@@ -18,7 +17,7 @@
 
 This repository documents my hands-on engineering journey from **Cloud Security Analyst (T1)** toward **Network Security Engineer** and ultimately **Security Architect**.
 
-Every lab in this portfolio is sourced from **Pluralsight hands-on labs** and documented to enterprise standard — including the business challenge it solves, full technical implementation, KQL monitoring queries, and a production translation showing how each lab concept scales to real-world environments.
+Every lab in this portfolio is documented to enterprise standard — including the business challenge it solves, full technical implementation, KQL monitoring queries, and a production translation showing how each lab concept scales to real-world environments.
 
 **Core Theme:** *Securing the Hybrid Enterprise: A Defense-in-Depth Implementation*
 
@@ -72,7 +71,7 @@ flowchart TD
 | Cloud Security Posture | Microsoft Defender for Cloud | Continuous compliance and threat detection |
 | IaC | Terraform · Bicep · ARM | Reproducible infrastructure deployments |
 | Query Language | Kusto (KQL) | Threat hunting and security analytics |
-| Training Platform | Pluralsight (Full Plan) | Hands-on lab environment |
+
 
 ---
 
@@ -119,39 +118,39 @@ Lets_Net_Sec_Eng_Portfolio/
 ## 🚦 Lab Progress Dashboard
 
 ### 📁 01 — Identity & Governance
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| Entra ID User & Group Management | Security · Cloud | 🔜 Next Up | Coming soon |
-| Configuring Azure RBAC | Security · Cloud | 🔜 Planned | Coming soon |
-| Implementing Azure Policy | Security · Cloud | 🔜 Planned | Coming soon |
-| Key Vault Secrets Management | Security · Cloud | 🔜 Planned | Coming soon |
+| Lab | Status | README |
+|---|---|---|
+| Entra ID User & Group Management | 🔜 Next Up | Coming soon |
+| Configuring Azure RBAC | 🔜 Planned | Coming soon |
+| Implementing Azure Policy | 🔜 Planned | Coming soon |
+| Key Vault Secrets Management | 🔜 Planned | Coming soon |
 
 ### 📁 02 — Hybrid Infrastructure Automation
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| Onboard Linux to Azure Arc | Cloud · IT Ops | ✅ Complete | [View →](02-Hybrid-Infrastructure-Automation/azure-arc-linux-onboarding/README.md) |
-| Onboard Windows Server to Azure Arc | Cloud · IT Ops | 🔄 In Progress | [View →](02-Hybrid-Infrastructure-Automation/azure-arc-windows-onboarding/README.md) |
-| Terraform: Deploy Azure Resources | Cloud · IT Ops | 🔜 Planned | Coming soon |
-| Bicep / ARM Templates | Cloud · IT Ops | 🔜 Planned | Coming soon |
+| Lab | Status | README |
+|---|---|---|
+| Onboard Linux to Azure Arc | ✅ Complete | [View →](02-Hybrid-Infrastructure-Automation/azure-arc-linux-onboarding/README.md) |
+| Onboard Windows Server to Azure Arc | 🔄 In Progress | [View →](02-Hybrid-Infrastructure-Automation/azure-arc-windows-onboarding/README.md) |
+| Terraform: Deploy Azure Resources | 🔜 Planned | Coming soon |
+| Bicep / ARM Templates | 🔜 Planned | Coming soon |
 
 ### 📁 03 — Network Security Engineering ⭐ Core Focus
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| Deploying a Virtual Network & Subnets | Security · Cloud | ✅ Complete | [View →](03-Network-Security-Engineering/vnet-subnet-nsg/README.md) |
-| Deploying a Virtual Machine (Azure Portal) | Security · Cloud | ✅ Complete | [View →](03-Network-Security-Engineering/azure-vm-deployment/README.md) |
-| VNet Peering — Hub-and-Spoke | Security · IT Ops | 🔜 Next Up | Coming soon |
-| Private Link & Private Endpoints | Security · Cloud | 🔜 Planned | Coming soon |
-| Azure Firewall Configuration | Security · IT Ops | 🔜 Planned | Coming soon |
-| Web Application Firewall (WAF) | Security | 🔜 Planned | Coming soon |
-| Azure Bastion — Secure Remote Access | Security · Cloud | 🔜 Planned | Coming soon |
+| Lab | Status | README |
+|---|---|---|
+| Deploying a Virtual Network & Subnets | ✅ Complete | [View →](03-Network-Security-Engineering/vnet-subnet-nsg/README.md) |
+| Deploying a Virtual Machine (Azure Portal) | ✅ Complete | [View →](03-Network-Security-Engineering/azure-vm-deployment/README.md) |
+| VNet Peering — Hub-and-Spoke | 🔜 Next Up | Coming soon |
+| Private Link & Private Endpoints | 🔜 Planned | Coming soon |
+| Azure Firewall Configuration | 🔜 Planned | Coming soon |
+| Web Application Firewall (WAF) | 🔜 Planned | Coming soon |
+| Azure Bastion — Secure Remote Access | 🔜 Planned | Coming soon |
 
 ### 📁 04 — Security Operations & Monitoring
-| Lab | Pluralsight Category | Status | README |
-|---|---|---|---|
-| Microsoft Sentinel: Create & Configure | Security | 🔜 Next Up | Coming soon |
-| KQL for Threat Hunting | Security | 🔜 Planned | Coming soon |
-| Logic App Playbooks (SOAR) | Security · IT Ops | 🔜 Planned | Coming soon |
-| Defender for Cloud | Security · Cloud | 🔜 Planned | Coming soon |
+| Lab | Status | README |
+|---|---|---|
+| Microsoft Sentinel: Create & Configure | 🔜 Next Up | Coming soon |
+| KQL for Threat Hunting | 🔜 Planned | Coming soon |
+| Logic App Playbooks (SOAR) | 🔜 Planned | Coming soon |
+| Defender for Cloud | 🔜 Planned | Coming soon |
 
 ---
 
@@ -183,4 +182,3 @@ Pillar 04 — Security Operations            ░░░░░░░░░░  0% 
 ---
 
 *Built by Matome Samson Letsoalo — Cloud Security Analyst → Network Security Engineer → Security Architect*
-*All labs are hands-on Pluralsight labs documented to enterprise standard.*

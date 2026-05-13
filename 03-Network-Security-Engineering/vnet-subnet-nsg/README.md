@@ -1,9 +1,5 @@
 # 🌐 Deploying a Virtual Network and Subnets
 
-> **Pillar:** 03 — Network Security Engineering
-> **Subcategory:** Network Foundations
-> **Pluralsight Category:** Security · Cloud
-> **Level:** Beginner | **Duration:** 1 hour
 
 ![Azure](https://img.shields.io/badge/Azure-Portal-0078D4?logo=microsoftazure)
 ![VNet](https://img.shields.io/badge/Network-Virtual%20Network-0078D4?logo=microsoftazure)
